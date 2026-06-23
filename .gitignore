@@ -1,7 +1,7 @@
+electron-app/
 node_modules/
-electron-app/dist/
-electron-app/node_modules/
 *.exe
+dist/
 backups/
 print.txt
 .vite/
