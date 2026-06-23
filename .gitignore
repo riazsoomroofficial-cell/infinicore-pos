@@ -1,5 +1,5 @@
-electron-app/
 node_modules/
+electron-app/
 *.exe
 dist/
 backups/
